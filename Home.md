@@ -1,6 +1,6 @@
 Welcome to the todo-for-you wiki!
 
-### Примерные запросы внутри Graphql
+### Пример запросов внутри Graphql(localhost:3001/graphql)
 [[Query Mock]]
 
 [[Mutation Mock]]
